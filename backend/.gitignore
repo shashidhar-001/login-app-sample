@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Go binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+backend
+
+# Test binary
+*.test
+
+# Go workspace file
+go.work
